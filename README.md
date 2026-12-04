@@ -1,8 +1,11 @@
 # Proposal Seminar — Analisis Pola Pembelian Konsumen
 
-**Nama:* Yedriliana Mahing
-**NIM:* 2301010139
-*Judul Penelitian:** Analisis Pola Pembelian Konsumen Menggunakan Algoritma FP-Growth untuk Strategi Promosi Penjualan pada Toko AC (Air Conditioner) Cabang Sesetan
+**Nama:** Yedriliana Mahing
+
+**NIM:** 2301010139
+
+**Judul Penelitian:** Analisis Pola Pembelian Konsumen Menggunakan Algoritma FP-Growth untuk Strategi Promosi Penjualan pada Toko AC (Air Conditioner) Cabang Sesetan
+
 
 ---
 
